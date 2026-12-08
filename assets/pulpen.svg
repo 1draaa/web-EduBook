@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi set pulpen gel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0f9ff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="pen1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="pen2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="pen3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#e11d48"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="17" stdDeviation="16" flood-color="#1e3a8a" flood-opacity=".19"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="32" y="32" width="736" height="536" rx="30" fill="none" stroke="#bfdbfe" stroke-width="1.2"/>
+  <circle cx="684" cy="126" r="87" fill="#bfdbfe" opacity=".55"/>
+  <circle cx="108" cy="476" r="80" fill="#93c5fd" opacity=".25"/>
+  <path d="M84 428c91-44 155-25 219 17s129 35 201-10 148-48 216 4" fill="none" stroke="#60a5fa" stroke-width="3" opacity=".28" stroke-dasharray="8 9"/>
+  <ellipse cx="404" cy="487" rx="206" ry="26" fill="#1e3a8a" opacity=".12"/>
+  <g filter="url(#shadow)">
+    <g transform="rotate(16 400 310)">
+      <rect x="194" y="136" width="58" height="326" rx="24" fill="url(#pen1)"/>
+      <rect x="205" y="118" width="36" height="36" rx="12" fill="#0c4a6e"/>
+      <rect x="219" y="104" width="8" height="27" rx="4" fill="#e2e8f0"/>
+      <path d="M194 428h58l-8 62-21 26-21-26Z" fill="#e0f2fe"/>
+      <path d="m223 488 21 28 8-62h-29Z" fill="#0f172a"/>
+      <rect x="205" y="268" width="36" height="102" rx="10" fill="#075985" opacity=".34"/>
+      <rect x="212" y="285" width="22" height="4" rx="2" fill="#e0f2fe" opacity=".6"/>
+    </g>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="rotate(2 400 300)">
+      <rect x="372" y="97" width="60" height="341" rx="25" fill="url(#pen2)"/>
+      <rect x="384" y="78" width="36" height="37" rx="12" fill="#312e81"/>
+      <rect x="398" y="62" width="8" height="29" rx="4" fill="#e2e8f0"/>
+      <path d="M372 405h60l-8 63-22 27-22-27Z" fill="#e0e7ff"/>
+      <path d="m402 468 22 27 8-63h-30Z" fill="#111827"/>
+      <rect x="384" y="226" width="36" height="105" rx="10" fill="#3730a3" opacity=".38"/>
+      <rect x="391" y="244" width="22" height="4" rx="2" fill="#e0e7ff" opacity=".65"/>
+    </g>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="rotate(-13 400 310)">
+      <rect x="548" y="144" width="58" height="323" rx="24" fill="url(#pen3)"/>
+      <rect x="559" y="126" width="36" height="36" rx="12" fill="#881337"/>
+      <rect x="573" y="112" width="8" height="27" rx="4" fill="#e2e8f0"/>
+      <path d="M548 435h58l-8 61-21 26-21-26Z" fill="#ffe4e6"/>
+      <path d="m577 494 21 28 8-61h-29Z" fill="#111827"/>
+      <rect x="559" y="274" width="36" height="101" rx="10" fill="#9f1239" opacity=".3"/>
+      <rect x="566" y="291" width="22" height="4" rx="2" fill="#ffe4e6" opacity=".65"/>
+    </g>
+  </g>
+  <g transform="translate(557 390)">
+    <circle r="47" fill="#fff" opacity=".95" filter="url(#shadow)"/>
+    <text x="0" y="9" fill="#0284c7" font-family="Consolas, monospace" font-size="19" font-weight="700" text-anchor="middle">0.5</text>
+  </g>
+  <g transform="translate(186 164)">
+    <circle r="38" fill="#fff" opacity=".9" filter="url(#shadow)"/>
+    <path d="M-17 15 6-17l11 8-23 32-15 5Z" fill="none" stroke="#0284c7" stroke-width="2.3" stroke-linejoin="round"/>
+  </g>
+  <g opacity=".8">
+    <circle cx="635" cy="105" r="7" fill="#818cf8"/>
+    <circle cx="666" cy="86" r="4" fill="#2dd4bf"/>
+    <circle cx="700" cy="110" r="5" fill="#fb7185"/>
+  </g>
+</svg>

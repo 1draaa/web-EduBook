@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduBook & Campus Gear Store — toko buku dan perlengkapan kuliah pilihan mahasiswa.">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>EduBook & Campus Gear Store</title>
+
+  <!-- Font eksternal dengan fallback sistem agar tetap nyaman dibaca saat offline -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <!-- ================= HEADER ================= -->
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <p><span class="pulse-dot" aria-hidden="true"></span> Semester baru, semangat baru! Pakai kode <strong>CAMPUS10</strong> untuk potongan 10%.</p>
+      <p class="announcement__shipping">Gratis ongkir min. belanja Rp250.000</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="EduBook & Campus Gear Store — kembali ke atas">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/>
+            <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>EduBook</strong>
+          <small>Campus Gear Store</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="is-active" href="#katalog">Katalog</a>
+        <a href="#katalog" data-nav-filter="Buku">Buku</a>
+        <a href="#katalog" data-nav-filter="Alat Tulis">Alat Tulis</a>
+        <a href="#katalog" data-nav-filter="Elektronik">Elektronik</a>
+        <a href="#algoritma">Tentang Logika</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="help-link" href="#keunggulan">Kenapa EduBook?</a>
+        <button class="cart-button" id="cartButton" type="button" aria-haspopup="dialog" aria-controls="cartDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H6"/>
+            <circle cx="9" cy="20" r="1.4"/>
+            <circle cx="18" cy="20" r="1.4"/>
+          </svg>
+          <span class="cart-button__label">Keranjang</span>
+          <span class="cart-count" id="cartCount" aria-label="0 item di keranjang">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero__glow hero__glow--one" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow"><span class="eyebrow__icon">✦</span> Kurasi khusus anak kampus</span>
+          <h1>Belajar lebih fokus.<br><span class="text-gradient">Gear-nya kami siapkan.</span></h1>
+          <p class="hero__lead">Dari buku referensi andalan sampai perlengkapan digital yang bikin hari kuliah lebih efisien. Semua sudah dikurasi, tinggal pilih yang cocok dengan ritme belajarmu.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#katalog">
+              Jelajahi katalog
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <button class="btn btn--ghost" id="promoButton" type="button">
+              <span class="btn__promo-icon" aria-hidden="true">%</span>
+              Lihat promo kampus
+            </button>
+          </div>
+
+          <div class="hero__proof">
+            <div class="proof-avatars" aria-hidden="true">
+              <span>RA</span><span>NS</span><span>AP</span><span>+2k</span>
+            </div>
+            <div class="proof-copy">
+              <div class="rating-line" aria-label="Rating 4,9 dari 5">
+                <span class="rating-stars" style="--rating: 98%" aria-hidden="true"></span>
+                <strong>4.9/5</strong>
+              </div>
+              <p>Dipercaya 2.000+ mahasiswa di seluruh Indonesia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-label="Ilustrasi buku dan perlengkapan kuliah">
+          <div class="hero__shape" aria-hidden="true"></div>
+          <div class="hero__image-card">
+            <img src="assets/hero-study.svg" alt="Buku, laptop, headphone, dan alat tulis di atas meja belajar">
+          </div>
+
+          <div class="floating-card floating-card--rating">
+            <span class="floating-card__icon floating-card__icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 5.9 6.6 1-4.8 4.6 1.2 6.5-5.9-3.1-5.9 3.1 1.2-6.5L2.5 9.4l6.6-1L12 2.5Z"/></svg>
+            </span>
+            <span><strong>4.9 rating</strong><small>Ulasan mahasiswa</small></span>
+          </div>
+
+          <div class="floating-card floating-card--stock">
+            <span class="floating-card__icon floating-card__icon--teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>
+            </span>
+            <span><strong>Ready stock</strong><small>Dikirim hari ini</small></span>
+          </div>
+
+          <div class="hero__mini-card" aria-hidden="true">
+            <span class="mini-card__label">Fokus mode</span>
+            <span class="mini-card__wave">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KEUNGGULAN ================= -->
+    <section class="benefits" id="keunggulan" aria-label="Keunggulan berbelanja di EduBook">
+      <div class="container">
+        <div class="benefits__grid">
+          <article class="benefit">
+            <span class="benefit__icon benefit__icon--indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg>
+            </span>
+            <div><strong>Gratis ongkir</strong><p>Untuk belanja minimal Rp250.000</p></div>
+          </article>
+          <article class="benefit">
+            <span class="benefit__icon benefit__icon--teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5c0 4.6 3.1 8.8 7.5 10 4.4-1.2 7.5-5.4 7.5-10V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <div><strong>100% original</strong><p>Produk kurasi, kualitas terjamin</p></div>
+          </article>
+          <article class="benefit">
+            <span class="benefit__icon benefit__icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16v11H4z"/><path d="M4 10h16M8 15h3"/><path d="m7 7 2-3h6l2 3"/></svg>
+            </span>
+            <div><strong>Harga mahasiswa</strong><p>Paket hemat & kupon eksklusif</p></div>
+          </article>
+          <article class="benefit">
+            <span class="benefit__icon benefit__icon--rose" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.4-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.6-7.5 10-7.5 10Z"/></svg>
+            </span>
+            <div><strong>Dukungan mahasiswa</strong><p>Tim kami siap bantu setiap hari</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KATALOG ================= -->
+    <section class="catalog" id="katalog">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">Katalog pilihan</span>
+            <h2>Temukan kebutuhan semestermu</h2>
+            <p>Delapan produk terkurasi untuk menemani kelas, tugas, dan deadline.</p>
+          </div>
+
+          <div class="search-box" role="search">
+            <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <label class="sr-only" for="searchInput">Cari produk berdasarkan nama</label>
+            <input id="searchInput" type="search" placeholder="Cari buku, headphone, flash drive..." autocomplete="off" spellcheck="false">
+            <button class="search-box__clear" id="clearSearch" type="button" aria-label="Hapus pencarian" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-chips" role="group" aria-label="Saring produk berdasarkan kategori">
+            <button class="filter-chip is-active" type="button" data-category="Semua">Semua <span class="chip-count" data-count="Semua">0</span></button>
+            <button class="filter-chip" type="button" data-category="Buku">Buku <span class="chip-count" data-count="Buku">0</span></button>
+            <button class="filter-chip" type="button" data-category="Alat Tulis">Alat Tulis <span class="chip-count" data-count="Alat Tulis">0</span></button>
+            <button class="filter-chip" type="button" data-category="Elektronik">Elektronik <span class="chip-count" data-count="Elektronik">0</span></button>
+          </div>
+
+          <label class="sort-control">
+            <span class="sort-control__label">Urutkan</span>
+            <span class="sort-control__select">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h11M8 12h8M8 18h5M4 4v16m0 0-2.5-2.5M4 20l2.5-2.5"/></svg>
+              <select id="sortSelect" aria-label="Urutkan produk">
+                <option value="recommended">Rekomendasi</option>
+                <option value="price-asc">Harga: termurah</option>
+                <option value="price-desc">Harga: termahal</option>
+                <option value="rating-desc">Rating tertinggi</option>
+                <option value="name-asc">Nama: A–Z</option>
+              </select>
+            </span>
+          </label>
+        </div>
+
+        <div class="result-meta">
+          <p id="resultCount" aria-live="polite">Menampilkan 8 produk</p>
+          <span class="algorithm-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg>
+            Sequential Search + Insertion Sort
+          </span>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <span class="empty-state__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8.5 11h5"/></svg>
+          </span>
+          <h3>Produk tidak ditemukan</h3>
+          <p>Coba kata kunci lain atau reset filter kategori.</p>
+          <button class="btn btn--primary btn--small" id="resetFilters" type="button">Reset pencarian</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ALGORITMA ================= -->
+    <section class="algorithm-section" id="algoritma">
+      <div class="container">
+        <div class="algorithm-panel">
+          <div class="algorithm-panel__intro">
+            <span class="section-kicker section-kicker--light">Di balik layar</span>
+            <h2>Bukan sekadar tampilan.<br>Setiap klik punya logika.</h2>
+            <p>Website ini dibangun dengan JavaScript murni untuk mendemonstrasikan penerapan algoritma dasar pada studi kasus e-commerce nyata.</p>
+            <div class="algorithm-panel__note">
+              <span aria-hidden="true">💡</span>
+              <p>Coba cari “algoritma”, urutkan harga, lalu gunakan kupon <strong>CAMPUS10</strong> di keranjang.</p>
+            </div>
+          </div>
+
+          <div class="algorithm-grid">
+            <article class="algorithm-card">
+              <span class="algorithm-card__number">01</span>
+              <span class="algorithm-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              </span>
+              <h3>Sequential Search</h3>
+              <p>Menelusuri array produk satu per satu untuk menemukan nama yang cocok secara real-time.</p>
+              <code>sequentialSearch()</code>
+            </article>
+
+            <article class="algorithm-card">
+              <span class="algorithm-card__number">02</span>
+              <span class="algorithm-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h8M8 18h4"/><path d="m4 4 2 2 2-2M4 20l2-1 2 1"/></svg>
+              </span>
+              <h3>Insertion Sort</h3>
+              <p>Menyusun ulang data berdasarkan harga atau rating menggunakan perbandingan bertahap.</p>
+              <code>insertionSort()</code>
+            </article>
+
+            <article class="algorithm-card">
+              <span class="algorithm-card__number">03</span>
+              <span class="algorithm-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5Z"/></svg>
+              </span>
+              <h3>Array Filtering</h3>
+              <p>Menyaring produk berdasarkan kategori aktif dan menggabungkannya dengan hasil pencarian.</p>
+              <code>filterByCategory()</code>
+            </article>
+
+            <article class="algorithm-card">
+              <span class="algorithm-card__number">04</span>
+              <span class="algorithm-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M8.5 14.5A6 6 0 1 1 15.5 14.5c-.9.7-1.5 1.5-1.5 2.5h-4c0-1-.6-1.8-1.5-2.5Z"/></svg>
+              </span>
+              <h3>If–Else Logic</h3>
+              <p>Menentukan diskon kupon, ongkir, dan validasi stok lewat percabangan kondisi yang terstruktur.</p>
+              <code>calculateDiscount()</code>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="EduBook — kembali ke atas">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/></svg>
+          </span>
+          <span class="brand__text"><strong>EduBook</strong><small>Campus Gear Store</small></span>
+        </a>
+        <p>Buku, alat tulis, dan teknologi untuk menemani setiap proses belajarmu.</p>
+        <span class="project-badge">Tugas Akhir · Algoritma &amp; Pemrograman</span>
+      </div>
+
+      <div class="footer__links">
+        <div>
+          <h3>Belanja</h3>
+          <a href="#katalog">Semua produk</a>
+          <a href="#katalog" data-nav-filter="Buku">Buku</a>
+          <a href="#katalog" data-nav-filter="Alat Tulis">Alat tulis</a>
+          <a href="#katalog" data-nav-filter="Elektronik">Elektronik</a>
+        </div>
+        <div>
+          <h3>Bantuan</h3>
+          <a href="#keunggulan">Pengiriman</a>
+          <a href="#algoritma">Tentang website</a>
+          <button type="button" data-footer-coupon>Cara pakai kupon</button>
+          <a href="#top">Kembali ke atas</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 EduBook &amp; Campus Gear Store. Dibuat untuk pembelajaran.</p>
+      <p>HTML5 · CSS3 · Vanilla JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- ================= KERANJANG (DRAWER) ================= -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <div>
+        <span class="drawer-kicker">Pesananmu</span>
+        <h2 id="cartTitle">Keranjang <span id="cartTitleCount">(0)</span></h2>
+      </div>
+      <button class="icon-button" id="closeCart" type="button" aria-label="Tutup keranjang">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="cart-drawer__body" id="cartItems"></div>
+
+    <div class="cart-drawer__footer" id="cartFooter" hidden>
+      <div class="coupon-box">
+        <form class="coupon-form" id="couponForm" novalidate>
+          <label class="sr-only" for="couponInput">Kode kupon</label>
+          <input id="couponInput" type="text" placeholder="Punya kode kupon?" maxlength="20" autocomplete="off">
+          <button type="submit">Pakai</button>
+        </form>
+        <div class="coupon-message-row">
+          <p class="coupon-message" id="couponMessage"></p>
+          <button class="text-button" id="removeCoupon" type="button" hidden>Hapus</button>
+        </div>
+      </div>
+
+      <div class="order-summary">
+        <div class="summary-row"><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div>
+        <div class="summary-row summary-row--discount" id="discountRow" hidden><span>Diskon kupon</span><strong id="cartDiscount">−Rp0</strong></div>
+        <div class="summary-row"><span>Ongkos kirim</span><strong id="cartShipping">Rp0</strong></div>
+        <p class="shipping-hint" id="shippingHint"></p>
+        <div class="summary-total"><span>Total bayar</span><strong id="cartTotal">Rp0</strong></div>
+      </div>
+
+      <button class="btn btn--primary btn--block" id="checkoutButton" type="button">
+        Checkout sekarang
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <p class="secure-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        Transaksi aman · Demo tugas akhir
+      </p>
+    </div>
+  </aside>
+
+  <!-- ================= MODAL DETAIL PRODUK ================= -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductName" aria-hidden="true">
+    <div class="modal__backdrop" data-close-product-modal></div>
+    <div class="modal__panel product-modal__panel">
+      <button class="icon-button modal__close" id="closeProductModal" type="button" aria-label="Tutup detail produk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="product-modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL SUKSES CHECKOUT ================= -->
+  <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-close-success-modal></div>
+    <div class="modal__panel success-panel">
+      <span class="success-panel__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>
+      </span>
+      <span class="section-kicker">Pesanan diterima</span>
+      <h2 id="successTitle">Terima kasih sudah belanja!</h2>
+      <p>Pesanan <strong id="successOrderId">#EDU-000000</strong> berhasil dibuat. Ini adalah simulasi checkout untuk demo tugas akhir.</p>
+      <div class="success-panel__total">
+        <span>Total pesanan</span>
+        <strong id="successTotal">Rp0</strong>
+      </div>
+      <button class="btn btn--primary btn--block" id="successDone" type="button">Kembali ke katalog</button>
+    </div>
+  </div>
+
+  <!-- Notifikasi interaktif -->
+  <div class="toast-stack" id="toastContainer" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>

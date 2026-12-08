@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi laptop stand aluminium">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="alu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="17" flood-color="#0f172a" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="32" y="32" width="736" height="536" rx="30" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="678" cy="119" r="88" fill="#cbd5e1" opacity=".45"/>
+  <circle cx="112" cy="479" r="78" fill="#94a3b8" opacity=".18"/>
+  <g stroke="#cbd5e1" stroke-width="1.4" opacity=".55">
+    <path d="M78 388h180M78 344h140M78 432h160M550 92v130M600 92v90"/>
+  </g>
+  <ellipse cx="403" cy="500" rx="225" ry="26" fill="#0f172a" opacity=".13"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(400 310) rotate(-3)">
+      <rect x="-213" y="-185" width="426" height="279" rx="17" fill="url(#screen)"/>
+      <rect x="-198" y="-170" width="396" height="249" rx="8" fill="#172033"/>
+      <rect x="-173" y="-143" width="204" height="13" rx="6" fill="#94a3b8" opacity=".5"/>
+      <rect x="-173" y="-116" width="118" height="7" rx="3.5" fill="#475569"/>
+      <rect x="-173" y="-96" width="156" height="7" rx="3.5" fill="#334155"/>
+      <rect x="70" y="-146" width="112" height="76" rx="9" fill="#1e293b"/>
+      <path d="M84-108c17-30 35-31 52-8s31 23 42-4" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round"/>
+      <rect x="-173" y="-63" width="91" height="54" rx="7" fill="#1e293b"/>
+      <rect x="-62" y="-63" width="91" height="54" rx="7" fill="#1e293b"/>
+      <rect x="49" y="-63" width="133" height="54" rx="7" fill="#312e81"/>
+      <circle cx="-159" cy="33" r="4" fill="#2dd4bf"/>
+      <rect x="-146" y="29" width="70" height="7" rx="3.5" fill="#334155"/>
+      <circle cx="0" cy="-184" r="3" fill="#64748b"/>
+      <path d="M-36 94h72" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(400 416)" opacity=".96">
+      <path d="M-245 0h490l-31 23H-214Z" fill="url(#alu)"/>
+      <path d="M-208 23h416l-11 22H-197Z" fill="#64748b"/>
+      <path d="M-178 45h356l-9 14H-169Z" fill="#475569" opacity=".8"/>
+      <rect x="-82" y="-10" width="164" height="8" rx="4" fill="#64748b" opacity=".55"/>
+      <rect x="-243" y="52" width="486" height="12" rx="6" fill="#94a3b8"/>
+    </g>
+  </g>
+  <g transform="translate(620 205)" filter="url(#shadow)">
+    <circle r="50" fill="#fff" opacity=".96"/>
+    <text x="0" y="5" fill="#0f172a" font-family="Sora, sans-serif" font-size="18" font-weight="800" text-anchor="middle">6</text>
+    <text x="0" y="21" fill="#64748b" font-family="Sora, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">LEVEL</text>
+  </g>
+  <g transform="translate(174 197)">
+    <circle r="42" fill="#fff" opacity=".92" filter="url(#shadow)"/>
+    <path d="M-17-16h21l4-6h13l4 6h4v9h-46zM-17-3v17h46V-3" fill="none" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M87 280h42M108 259v42" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <g opacity=".7">
+    <circle cx="693" cy="392" r="7" fill="#818cf8"/>
+    <circle cx="720" cy="414" r="4" fill="#2dd4bf"/>
+  </g>
+</svg>

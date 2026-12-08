@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi buku Algoritma dan Struktur Data">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#dbe4ff"/>
+    </linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#312e81" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="none" stroke="#c7d2fe" stroke-width="1" opacity=".45" x="32" y="32" rx="30"/>
+  <circle cx="120" cy="108" r="78" fill="#c7d2fe" opacity=".55"/>
+  <circle cx="704" cy="470" r="105" fill="#a5b4fc" opacity=".28"/>
+  <path d="M80 410c70-55 135-42 204 2s132 38 206-15" fill="none" stroke="#818cf8" stroke-width="3" opacity=".22" stroke-dasharray="8 9"/>
+  <ellipse cx="400" cy="489" rx="205" ry="28" fill="#312e81" opacity=".14"/>
+  <g filter="url(#shadow)">
+    <rect x="195" y="378" width="410" height="72" rx="15" fill="#312e81"/>
+    <rect x="213" y="390" width="374" height="13" rx="6" fill="#4338ca"/>
+    <rect x="240" y="443" width="320" height="7" rx="3" fill="#c7d2fe" opacity=".6"/>
+    <rect x="228" y="309" width="344" height="75" rx="15" fill="#0d9488"/>
+    <rect x="248" y="323" width="304" height="12" rx="6" fill="#14b8a6"/>
+    <rect x="273" y="374" width="254" height="6" rx="3" fill="#ccfbf1" opacity=".62"/>
+    <g transform="rotate(-4 400 282)">
+      <rect x="253" y="226" width="294" height="94" rx="13" fill="url(#book)"/>
+      <rect x="270" y="240" width="260" height="65" rx="6" fill="#eef2ff"/>
+      <rect x="289" y="257" width="72" height="8" rx="4" fill="#4f46e5"/>
+      <rect x="289" y="274" width="145" height="6" rx="3" fill="#c7d2fe"/>
+      <rect x="289" y="288" width="110" height="6" rx="3" fill="#c7d2fe"/>
+      <circle cx="494" cy="276" r="16" fill="#e0e7ff"/>
+      <path d="m487 276 5 5 10-12" fill="none" stroke="#4f46e5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(152 184)">
+    <circle r="51" fill="#ffffff" filter="url(#shadow)"/>
+    <text x="0" y="9" fill="#4f46e5" font-family="Consolas, monospace" font-size="26" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+  </g>
+  <g transform="translate(648 218)">
+    <circle r="43" fill="#ffffff" opacity=".95" filter="url(#shadow)"/>
+    <text x="0" y="8" fill="#0d9488" font-family="Consolas, monospace" font-size="25" font-weight="700" text-anchor="middle">{ }</text>
+  </g>
+  <g transform="translate(636 122)" opacity=".9">
+    <circle r="9" fill="#818cf8"/><circle cx="25" cy="18" r="5" fill="#2dd4bf"/><circle cx="-22" cy="26" r="4" fill="#f59e0b"/>
+  </g>
+  <path d="M573 102h47M596 79v47" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>
