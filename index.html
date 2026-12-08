@@ -15,7 +15,7 @@
   <!-- ================= HEADER ================= -->
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#beranda" aria-label="EduBook — kembali ke atas">
+      <a class="brand" href="index.html" aria-label="EduBook — kembali ke beranda">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/>
@@ -25,10 +25,17 @@
         <strong>EduBook</strong>
       </a>
 
-      <nav class="nav" aria-label="Navigasi utama">
-        <a href="#video">Video</a>
-        <a href="#galeri">Galeri</a>
-        <a href="#audio">Audio</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="Navigasi utama">
+        <a href="index.html" class="is-active" aria-current="page">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="tentang.html">Tentang</a>
         <a href="#kontak">Kontak</a>
       </nav>
     </div>

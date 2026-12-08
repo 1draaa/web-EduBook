@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeri EduBook — suasana belajar, kampus, dan produk pilihan dalam satu galeri interaktif dengan lightbox.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>EduBook — Galeri</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="atas">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="EduBook — kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/>
+            <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/>
+          </svg>
+        </span>
+        <strong>EduBook</strong>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="galeri.html" class="is-active" aria-current="page">Galeri</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="index.html#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= JUDUL HALAMAN ================= -->
+    <section class="page-head page-head--plain wrap">
+      <div class="page-head-copy">
+        <span class="kicker">Galeri</span>
+        <h1>Suasana belajar & produk kami</h1>
+        <p>Sembilan foto pilihan: meja belajar, sudut kampus, dan ilustrasi produk EduBook. Klik salah satu foto untuk memperbesar, lalu geser dengan tombol panah.</p>
+      </div>
+    </section>
+
+    <!-- ================= GALERI ================= -->
+    <section class="section wrap" id="galeri">
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="Saring berdasarkan kategori foto">
+          <button type="button" class="chip is-active" data-gallery-filter="semua" aria-pressed="true">Semua</button>
+          <button type="button" class="chip" data-gallery-filter="belajar" aria-pressed="false">Belajar</button>
+          <button type="button" class="chip" data-gallery-filter="kampus" aria-pressed="false">Kampus</button>
+          <button type="button" class="chip" data-gallery-filter="produk" aria-pressed="false">Produk</button>
+        </div>
+        <span class="toolbar-note">Klik foto untuk memperbesar</span>
+      </div>
+
+      <noscript>
+        <p class="noscript-note">Aktifkan JavaScript untuk mengaktifkan filter kategori dan tampilan besar (lightbox).</p>
+      </noscript>
+
+      <div class="result-line">
+        <span id="galleryCount">Menampilkan 9 dari 9 foto</span>
+        <span>Gunakan ← → untuk berpindah foto</span>
+      </div>
+
+      <div class="gallery" data-gallery>
+        <figure data-gallery-item data-cat="belajar">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1000&q=80"
+               alt="Meja belajar dengan buku, catatan, dan kopi" loading="lazy" width="1000" height="750">
+          <figcaption>Meja belajar pagi</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Meja belajar pagi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="belajar">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=80"
+               alt="Tangan menulis catatan di buku" loading="lazy" width="1000" height="750">
+          <figcaption>Mencatat catatan kuliah</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Mencatat catatan kuliah">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="belajar">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1000&q=80"
+               alt="Buku catatan dan kopi di meja" loading="lazy" width="1000" height="750">
+          <figcaption>Kopi & catatan</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Kopi dan catatan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="kampus">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=80"
+               alt="Rak buku perpustakaan" loading="lazy" width="1000" height="750">
+          <figcaption>Ruang baca perpustakaan</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Ruang baca perpustakaan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="kampus">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1000&q=80"
+               alt="Tumpukan buku pelajaran" loading="lazy" width="1000" height="750">
+          <figcaption>Tumpukan buku referensi</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Tumpukan buku referensi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="kampus">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1000&q=80"
+               alt="Rak buku tinggi di perpustakaan" loading="lazy" width="1000" height="750">
+          <figcaption>Lorong rak buku tinggi</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Lorong rak buku tinggi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="produk">
+          <img src="assets/notebook.svg" alt="Ilustrasi Notebook Grid A5" loading="lazy" width="800" height="600">
+          <figcaption>Notebook Grid A5</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Notebook Grid A5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="produk">
+          <img src="assets/headphone.svg" alt="Ilustrasi headphone Study Pro" loading="lazy" width="800" height="600">
+          <figcaption>Headphone Study Pro</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Headphone Study Pro">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+
+        <figure data-gallery-item data-cat="produk">
+          <img src="assets/laptop-stand.svg" alt="Ilustrasi standing laptop aluminium" loading="lazy" width="800" height="600">
+          <figcaption>Standing laptop aluminium</figcaption>
+          <button type="button" class="gallery-open" aria-label="Perbesar foto: Standing laptop aluminium">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>
+            </svg>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= AJAKAN ================= -->
+    <section class="section wrap">
+      <div class="cta-band">
+        <div>
+          <h3>Tertarik dengan yang di foto?</h3>
+          <p>Semua produk pada galeri tersedia di katalog, lengkap dengan harga dan stok terbaru.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn" href="produk.html">Buka katalog</a>
+          <a class="btn btn-outline" href="tentang.html">Kenali EduBook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Tampilan foto besar" hidden>
+    <button class="lb-btn lb-close" type="button" aria-label="Tutup tampilan besar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"/>
+      </svg>
+    </button>
+
+    <button class="lb-btn lb-prev" type="button" aria-label="Foto sebelumnya">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M15 5l-7 7 7 7"/>
+      </svg>
+    </button>
+
+    <figure class="lb-stage">
+      <img id="lbImage" src="" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+
+    <button class="lb-btn lb-next" type="button" aria-label="Foto berikutnya">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 5l7 7-7 7"/>
+      </svg>
+    </button>
+
+    <p class="lb-count" id="lbCount" aria-live="polite"></p>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> EduBook. Tugas Akhir Pemrograman Web.</p>
+      <a href="#atas">Kembali ke atas</a>
+    </div>
+  </footer>
+
+</body>
+</html>

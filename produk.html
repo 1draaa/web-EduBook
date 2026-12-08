@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog EduBook — buku, alat tulis, gadget, dan aksesori belajar. Cari, filter kategori, dan urutkan harga.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>EduBook — Katalog Produk</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="atas">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="EduBook — kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/>
+            <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/>
+          </svg>
+        </span>
+        <strong>EduBook</strong>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html" class="is-active" aria-current="page">Produk</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="index.html#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= JUDUL HALAMAN ================= -->
+    <section class="page-head page-head--plain wrap">
+      <div class="page-head-copy">
+        <span class="kicker">Katalog</span>
+        <h1>Perlengkapan belajar pilihan</h1>
+        <p>Delapan produk kurasi EduBook — dari buku referensi sampai gadget penunjang fokus. Ketik untuk mencari, saring per kategori, lalu urutkan sesukamu.</p>
+      </div>
+    </section>
+
+    <!-- ================= KATALOG ================= -->
+    <section class="section wrap" id="katalog">
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.6-3.6"/>
+          </svg>
+          <input type="search" id="productSearch" placeholder="Cari produk, misal: notebook" aria-label="Cari produk" autocomplete="off">
+        </label>
+
+        <div class="chips" role="group" aria-label="Saring berdasarkan kategori">
+          <button type="button" class="chip is-active" data-filter="semua" aria-pressed="true">Semua</button>
+          <button type="button" class="chip" data-filter="buku" aria-pressed="false">Buku</button>
+          <button type="button" class="chip" data-filter="alat-tulis" aria-pressed="false">Alat Tulis</button>
+          <button type="button" class="chip" data-filter="gadget" aria-pressed="false">Gadget</button>
+          <button type="button" class="chip" data-filter="aksesori" aria-pressed="false">Aksesori</button>
+        </div>
+
+        <div class="sort">
+          <label for="productSort">Urutkan</label>
+          <select id="productSort">
+            <option value="default">Urutan awal</option>
+            <option value="termurah">Harga terendah</option>
+            <option value="termahal">Harga tertinggi</option>
+            <option value="nama">Nama A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <noscript>
+        <p class="noscript-note">Aktifkan JavaScript untuk mengaktifkan pencarian, filter kategori, dan pengurutan.</p>
+      </noscript>
+
+      <div class="result-line">
+        <span id="productCount">Menampilkan 8 dari 8 produk</span>
+        <span>Harga rupiah · stok diperbarui tiap hari</span>
+      </div>
+
+      <div class="product-grid" data-product-grid>
+
+        <article class="product-card" data-category="buku" data-name="Kalkulus untuk Teknik" data-price="98000">
+          <div class="product-media">
+            <span class="badge">Terlaris</span>
+            <img src="assets/kalkulus.svg" alt="Ilustrasi buku Kalkulus untuk Teknik" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Buku</span>
+            <h3>Kalkulus untuk Teknik</h3>
+            <p>Panduan kalkulus 1–3 dengan ribuan contoh soal dan pembahasan langkah demi langkah.</p>
+            <div class="product-foot">
+              <span class="price">Rp 98.000</span>
+              <span class="stock">Stok siap kirim</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="buku" data-name="Algoritma dan Struktur Data" data-price="115000">
+          <div class="product-media">
+            <img src="assets/algoritma.svg" alt="Ilustrasi buku Algoritma dan Struktur Data" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Buku</span>
+            <h3>Algoritma & Struktur Data</h3>
+            <p>Konsep, pseudocode, dan latihan pemodelan data untuk mahasiswa informatika.</p>
+            <div class="product-foot">
+              <span class="price">Rp 115.000</span>
+              <span class="stock">Stok siap kirim</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="buku" data-name="Basis Data Modern" data-price="132000">
+          <div class="product-media">
+            <img src="assets/basis-data.svg" alt="Ilustrasi buku Basis Data Modern" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Buku</span>
+            <h3>Basis Data Modern</h3>
+            <p>Dari SQL dan normalisasi hingga desain skema untuk aplikasi berskala besar.</p>
+            <div class="product-foot">
+              <span class="price">Rp 132.000</span>
+              <span class="stock">Stok terbatas</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="alat-tulis" data-name="Notebook Grid A5" data-price="35000">
+          <div class="product-media">
+            <span class="badge badge--new">Baru</span>
+            <img src="assets/notebook.svg" alt="Ilustrasi Notebook Grid A5" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Alat Tulis</span>
+            <h3>Notebook Grid A5</h3>
+            <p>160 halaman kertas 100 gsm dengan grid halus — pas untuk mencatat matriks.</p>
+            <div class="product-foot">
+              <span class="price">Rp 35.000</span>
+              <span class="stock">Stok siap kirim</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="alat-tulis" data-name="Set Pulpen Gel 3 Warna" data-price="27000">
+          <div class="product-media">
+            <img src="assets/pulpen.svg" alt="Ilustrasi set pulpen gel" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Alat Tulis</span>
+            <h3>Set Pulpen Gel 3 Warna</h3>
+            <p>Tinta gel 0,5 mm cepat kering dan anti luntur, cocok untuk mencatat cepat.</p>
+            <div class="product-foot">
+              <span class="price">Rp 27.000</span>
+              <span class="stock">Stok siap kirim</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="gadget" data-name="Headphone Study Pro ANC" data-price="475000">
+          <div class="product-media">
+            <span class="badge badge--sale">Diskon</span>
+            <img src="assets/headphone.svg" alt="Ilustrasi headphone Study Pro" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Gadget</span>
+            <h3>Headphone Study Pro ANC</h3>
+            <p>Peredam bising aktif agar tetap fokus saat belajar di ruang ramai.</p>
+            <div class="product-foot">
+              <span class="price">Rp 475.000</span>
+              <span class="stock">Gratis ongkir</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="gadget" data-name="Flashdisk USB-C 64GB" data-price="89000">
+          <div class="product-media">
+            <img src="assets/flashdisk.svg" alt="Ilustrasi USB-C flash drive 64GB" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Gadget</span>
+            <h3>Flashdisk USB-C 64GB</h3>
+            <p>Pindahkan tugas dengan cepat ke laptop, tablet, atau HP lewat satu port.</p>
+            <div class="product-foot">
+              <span class="price">Rp 89.000</span>
+              <span class="stock">Stok siap kirim</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="aksesori" data-name="Standing Laptop Aluminium" data-price="210000">
+          <div class="product-media">
+            <img src="assets/laptop-stand.svg" alt="Ilustrasi laptop stand aluminium" loading="lazy" width="800" height="600">
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Aksesori</span>
+            <h3>Standing Laptop Aluminium</h3>
+            <p>Ergonomis, ringan, dan cukup ramping untuk masuk ke tas kuliah.</p>
+            <div class="product-foot">
+              <span class="price">Rp 210.000</span>
+              <span class="stock">Stok siap kirim</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="productEmpty" hidden>
+        <strong>Produk tidak ditemukan</strong>
+        <span>Coba kata kunci lain atau pilih kategori “Semua”.</span>
+      </div>
+    </section>
+
+    <!-- ================= AJAKAN ================= -->
+    <section class="section wrap">
+      <div class="cta-band">
+        <div>
+          <h3>Belum yakin memilih yang mana?</h3>
+          <p>Lihat dulu foto suasana dan produk kami di halaman galeri, atau tanya langsung lewat halaman kontak.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn" href="galeri.html">Lihat galeri</a>
+          <a class="btn btn-outline" href="index.html#kontak">Hubungi kami</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> EduBook. Tugas Akhir Pemrograman Web.</p>
+      <a href="#atas">Kembali ke atas</a>
+    </div>
+  </footer>
+
+</body>
+</html>
